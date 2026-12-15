@@ -1,0 +1,69 @@
+.stop-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+.stop-row button {
+  font-size: 11px;
+  white-space: nowrap;
+}
+.stop-row .help {
+  font-size: 9px;
+}
+.result-section {
+  padding-top: 18px;
+}
+.result-section details {
+  border-bottom: 1px solid #e9ede3;
+  padding: 12px 0;
+  font-size: 11px;
+}
+.result-section summary {
+  color: #627955;
+}
+.result-list {
+  max-height: 200px;
+  overflow: auto;
+  margin-top: 12px;
+}
+.file-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  font-size: 10px;
+}
+.file-link span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.result-row {
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+  padding: 6px 0;
+  font-size: 11px;
+}
+.result-row small {
+  font-size: 9px;
+  color: #99a28c;
+  margin-top: 5px;
+}
+.finished-time {
+  font-size: 9px;
+  margin-top: 16px;
+}
+.muted {
+  color: #96a189;
+}
+.success-text {
+  color: #518951;
+}
+.error-text {
+  color: #b35e48 !important;
+}
+.warning-text {
+  color: #ac8f41;
+}

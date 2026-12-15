@@ -1,0 +1,54 @@
+.log-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.log-heading h3 {
+  font-weight: 550;
+  font-size: 12px;
+}
+.log-heading label {
+  font-size: 9px;
+  color: #8c9a7d;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.log-heading input {
+  height: 12px;
+  width: 12px;
+}
+.log-box {
+  height: 205px;
+  overflow: auto;
+  background: #243b32;
+  color: #cedac9;
+  border: 1px solid #2b4238;
+  border-radius: 8px;
+  padding: 14px 12px;
+  font-size: 9px;
+  line-height: 1.8;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  scrollbar-color: #56715d #243b32;
+}
+.log-line {
+  display: flex;
+  gap: 12px;
+  padding: 2px 0;
+}
+.log-line time {
+  color: #738e78;
+  font-size: 8px;
+  white-space: nowrap;
+}
+.log-line > span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.log-warning {
+  color: #e3c991;
+}
+.log-placeholder {
+  color: #859e87;
+}

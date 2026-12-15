@@ -1,0 +1,105 @@
+@media (max-width: 1000px) {
+  .app-shell {
+    padding: 0 25px;
+  }
+  .workspace {
+    gap: 16px;
+    grid-template-columns: minmax(330px, 1fr) minmax(330px, 1fr);
+  }
+  .form-panel,
+  .monitor {
+    padding: 21px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .hero-index {
+    display: none;
+  }
+  .connection-caption {
+    margin-left: 0;
+  }
+  .form-actions {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 0 18px;
+  }
+  .topbar {
+    height: 72px;
+  }
+  .brand {
+    font-size: 18px;
+  }
+  .local-badge {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+  .hero {
+    padding-top: 30px;
+  }
+  .hero h1 {
+    font-size: 28px;
+    line-height: 1.25;
+  }
+  .hero p {
+    font-size: 12px;
+  }
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  .connections {
+    gap: 12px;
+  }
+  .connections > div {
+    flex-basis: 100%;
+  }
+  .connection-caption {
+    font-size: 9px;
+  }
+  .empty-monitor {
+    min-height: 400px;
+  }
+  .empty-visual {
+    margin-top: 20px;
+    height: 145px;
+  }
+  .form-panel,
+  .monitor {
+    padding: 22px;
+  }
+  .empty-monitor > p {
+    font-size: 11px;
+  }
+  footer {
+    font-size: 8px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .depth-row {
+    gap: 8px;
+    margin-left: 0;
+  }
+  .stop-row {
+    flex-wrap: wrap;
+  }
+  .mode-option {
+    font-size: 9px;
+  }
+  .form-actions .secondary-button {
+    flex: 1;
+  }
+  .hero-index {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

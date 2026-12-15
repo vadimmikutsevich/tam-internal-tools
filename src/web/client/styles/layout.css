@@ -1,0 +1,147 @@
+.app-shell {
+  max-width: 1320px;
+  margin: auto;
+  padding: 0 48px;
+}
+.topbar {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  color: #233934;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+}
+.brand:hover {
+  text-decoration: none;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--green);
+  color: #fff;
+  border-radius: 9px;
+  font-size: 26px;
+  font-weight: 400;
+}
+.brand-light {
+  font-weight: 400;
+  color: #65786b;
+}
+.local-badge {
+  font-size: 11px;
+  border: 1px solid #dce4d8;
+  border-radius: 50px;
+  padding: 8px 12px;
+  background: #edf1e8;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #54705d;
+}
+.status-dot {
+  width: 6px;
+  height: 6px;
+  background: #459976;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.status-dot.missing {
+  background: #c39e53;
+}
+.hero {
+  padding: 43px 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  color: #6b7c70;
+}
+.hero .eyebrow span {
+  margin: 0 9px;
+  color: #9aac99;
+}
+.hero h1 {
+  font-size: 35px;
+  font-weight: 550;
+  letter-spacing: -1.3px;
+  margin: 12px 0;
+}
+.hero p {
+  font-size: 13px;
+  color: #748176;
+  line-height: 1.6;
+}
+.hero-index {
+  font-size: 29px;
+  color: #a8b5a4;
+  font-weight: 300;
+  white-space: nowrap;
+  padding-bottom: 5px;
+}
+.hero-index span {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  margin-left: 9px;
+  color: #8c998d;
+}
+.connections {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px 26px;
+  margin: 0 0 22px;
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-size: 10px;
+  color: var(--muted);
+}
+.connections > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  max-width: 100%;
+  min-width: 0;
+}
+.connections > div > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 230px;
+}
+.connections strong {
+  font-size: 11px;
+  font-weight: 600;
+  color: #53685a;
+}
+.connection-caption {
+  margin-left: auto;
+  font-size: 10px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(360px, 1fr) minmax(390px, 1.05fr);
+  gap: 24px;
+  align-items: start;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  box-shadow: 0 4px 12px #243a2e03;
+}

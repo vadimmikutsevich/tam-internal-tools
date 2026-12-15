@@ -1,0 +1,8 @@
+{
+  "recursive": false,
+  "maxDepth": 1,
+  "concurrency": 4,
+  "maxBytesMb": 15,
+  "keepIds": false,
+  "fullHtml": false
+}

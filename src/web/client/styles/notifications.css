@@ -1,0 +1,60 @@
+.notice,
+.error-box {
+  padding: 12px 14px;
+  border-radius: 7px;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 16px;
+}
+.notice {
+  background: #fbf8ee;
+  color: #8f783d;
+  border: 1px solid #ece3c8;
+}
+.error-box {
+  background: #fff3ef;
+  color: #a8513a;
+  border: 1px solid #f3dace;
+  overflow-wrap: anywhere;
+}
+.error-box .text-button {
+  display: block;
+}
+.inline-error {
+  font-size: 11px;
+  color: #b35f48;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+.check-result {
+  background: #f1f7f1;
+  border: 1px solid #dbe9d9;
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 16px;
+  font-size: 11px;
+  color: #497246;
+}
+.check-result > strong {
+  font-size: 12px;
+}
+.check-result ul {
+  margin: 9px 0;
+  padding-left: 17px;
+  line-height: 1.8;
+  max-height: 120px;
+  overflow: auto;
+}
+.check-result .help {
+  overflow-wrap: anywhere;
+}
+.check-warning {
+  font-size: 10px;
+  color: #8c804a;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+.check-result.expired {
+  background: #faf8ed;
+  border-color: #e8e2c8;
+}

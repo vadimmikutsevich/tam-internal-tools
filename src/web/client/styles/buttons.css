@@ -1,0 +1,52 @@
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+.primary-button,
+.secondary-button {
+  padding: 11px 17px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 550;
+  min-height: 40px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.primary-button {
+  background: var(--green);
+  color: white;
+  flex: 1;
+}
+.primary-button:hover:not(:disabled) {
+  background: #0d5140;
+}
+.primary-button > span:last-child:not(.spinner) {
+  margin-left: auto;
+  font-size: 17px;
+}
+.secondary-button {
+  border: 1px solid #dbe3d7;
+  background: #fff;
+  color: #5d7055;
+}
+.secondary-button:hover:not(:disabled) {
+  background: #f3f6ef;
+}
+.text-button {
+  padding: 6px 0;
+  background: transparent;
+  color: var(--green);
+  text-align: left;
+  font-size: 11px;
+  text-decoration: underline;
+}
+.action-note {
+  font-size: 10px;
+  color: #9aa390;
+  line-height: 1.6;
+  margin: 12px 0 0;
+  text-align: center;
+}
