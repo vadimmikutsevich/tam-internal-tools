@@ -1,6 +1,6 @@
 .env
 node_modules/
-confluence-to-bookstack/web/dist/
+src/web/dist/
 confluence-export/
 bookstack-config.yml.bak
 bookstack-config.yml.lock
