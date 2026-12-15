@@ -69,6 +69,8 @@ books:
         bookstack_id: 136
       - name: "Viewing, Creating, and Editing a Campaign"
         link: "https://book.gambchamp.com/books/bonuses-and-promo/page/viewing-creating-and-editing-a-campaign"
+        confluence_id: "399540291"
+        bookstack_id: 137
   - name: "Notification System"
     pages:
       - name: "Email Templates. BackOffice"
