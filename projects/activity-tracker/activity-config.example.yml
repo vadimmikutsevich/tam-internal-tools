@@ -1,0 +1,15 @@
+timezone: Asia/Tbilisi
+jira:
+  project: B2B
+  boardId: 84
+  resolvedStatuses: [Resolved]
+  closedStatuses: [Closed, Cancelled, Done]
+channels:
+  - { name: internal-support, type: internal }
+  - { name: brand-support, type: brand }
+  - { name: partner-one, type: b2b }
+  - { name: partner-two, type: b2b }
+  - { name: partner-three, type: b2b }
+employees:
+  - email: anna@example.com
+  - email: mark@example.com

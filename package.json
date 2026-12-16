@@ -7,7 +7,7 @@
   ],
   "scripts": {
     "confluence": "npm start --workspace=confluence-html-export",
-    "placeholder": "npm start --workspace=placeholder",
+    "activity": "npm start --workspace=activity-tracker",
     "c2b": "npm run c2b --workspace=confluence-html-export --",
     "config:check": "npm run config:check --workspace=confluence-html-export --",
     "config:migrate": "npm run config:migrate --workspace=confluence-html-export --",

@@ -9,3 +9,4 @@ bookstack-config.yml.lock
 bookstack-config.yml.sync.lock
 bookstack-config.yml.*.tmp
 .DS_Store
+projects/activity-tracker/activity-config.yml
