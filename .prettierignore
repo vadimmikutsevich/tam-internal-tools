@@ -1,3 +1,4 @@
-src/web/dist/
+dist/
+confluence-export/
 bookstack-config.yml
 package-lock.json

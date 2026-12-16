@@ -2,7 +2,7 @@ import js from "@eslint/js";
 import globals from "globals";
 
 export default [
-  { ignores: ["src/web/dist/**"] },
+  { ignores: ["**/dist/**", "**/confluence-export/**"] },
   js.configs.recommended,
   {
     files: ["**/*.{cjs,mjs}"],
@@ -10,7 +10,7 @@ export default [
     languageOptions: { globals: globals.node },
   },
   {
-    files: ["src/web/client/**/*.{js,jsx}"],
+    files: ["projects/*/src/web/client/**/*.{js,jsx}"],
     languageOptions: { globals: globals.browser, parserOptions: { ecmaFeatures: { jsx: true } } },
   },
 ];
